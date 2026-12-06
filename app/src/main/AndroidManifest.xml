@@ -34,15 +34,21 @@
         <activity
             android:name=".SignIn"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize">
-
-        </activity>
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".WelcomeActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".MainActivityRecycler"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize"></activity>
+        <activity
+            android:name=".StudentDetailsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".StudentLoginActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -52,7 +58,7 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".StudentDetailsActivity"
+            android:name=".StudentMainActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>
